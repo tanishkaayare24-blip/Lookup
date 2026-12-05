@@ -1,0 +1,86 @@
+[
+  {
+    "id": "primary",
+    "file": "/data/match-primary.json",
+    "season": "2026",
+    "date": "2026-05-10",
+    "venue": "Shaheed Veer Narayan Singh International Stadium, Raipur",
+    "city": "Raipur",
+    "chasing": {
+      "name": "Royal Challengers Bengaluru",
+      "short": "RCB",
+      "color": "#D4AF37",
+      "accent": "#1F2937"
+    },
+    "bowling": {
+      "name": "Mumbai Indians",
+      "short": "MI",
+      "color": "#004BA0",
+      "accent": "#D1AB3E"
+    },
+    "target": 167,
+    "resultText": "Royal Challengers Bengaluru won by 2 wickets",
+    "dramaMetrics": {
+      "dramaScore": 236.01,
+      "highSwingBalls": 27,
+      "leadChanges": 16,
+      "lateDrama": 13
+    }
+  },
+  {
+    "id": "backup-1",
+    "file": "/data/match-backup-1.json",
+    "season": "2026",
+    "date": "2026-05-14",
+    "venue": "Himachal Pradesh Cricket Association Stadium, Dharamsala",
+    "city": "Dharamsala",
+    "chasing": {
+      "name": "Mumbai Indians",
+      "short": "MI",
+      "color": "#004BA0",
+      "accent": "#D1AB3E"
+    },
+    "bowling": {
+      "name": "Punjab Kings",
+      "short": "PBKS",
+      "color": "#F43F5E",
+      "accent": "#CBD5E1"
+    },
+    "target": 201,
+    "resultText": "Mumbai Indians won by 6 wickets",
+    "dramaMetrics": {
+      "dramaScore": 227.52,
+      "highSwingBalls": 25,
+      "leadChanges": 17,
+      "lateDrama": 12
+    }
+  },
+  {
+    "id": "backup-2",
+    "file": "/data/match-backup-2.json",
+    "season": "2015",
+    "date": "2015-05-14",
+    "venue": "Wankhede Stadium, Mumbai",
+    "city": "Mumbai",
+    "chasing": {
+      "name": "Kolkata Knight Riders",
+      "short": "KKR",
+      "color": "#7C3AED",
+      "accent": "#F59E0B"
+    },
+    "bowling": {
+      "name": "Mumbai Indians",
+      "short": "MI",
+      "color": "#004BA0",
+      "accent": "#D1AB3E"
+    },
+    "target": 172,
+    "resultText": "Mumbai Indians won by 5 runs",
+    "dramaMetrics": {
+      "dramaScore": 219.59,
+      "highSwingBalls": 22,
+      "leadChanges": 17,
+      "lateDrama": 13
+    }
+  }
+]

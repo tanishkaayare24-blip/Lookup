@@ -1,0 +1,39 @@
+{
+  "modelType": "logistic_regression_l2",
+  "features": [
+    "runs_needed",
+    "balls_left",
+    "wickets_lost",
+    "required_run_rate",
+    "current_run_rate"
+  ],
+  "mean": [
+    95.878379,
+    62.769695,
+    2.509468,
+    10.255693,
+    8.038668
+  ],
+  "std": [
+    52.047918,
+    33.377896,
+    2.16912,
+    5.721938,
+    1.870987
+  ],
+  "weights": [
+    -1.407231,
+    0.274385,
+    -1.004215,
+    -1.850808,
+    0.30658
+  ],
+  "bias": -0.06431,
+  "metrics": {
+    "matchesTrained": 1185,
+    "deliveriesTrained": 137887,
+    "valAccuracy": 0.7874,
+    "valLogLoss": 0.418,
+    "valBrierScore": 0.1387
+  }
+}

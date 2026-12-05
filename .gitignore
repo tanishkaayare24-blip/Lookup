@@ -1,0 +1,8 @@
+node_modules
+dist
+data_raw
+.env
+.env.local
+.vercel
+*.log
+*.tsbuildinfo
